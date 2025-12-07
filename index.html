@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/theme/black.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Markdown slide -->
+      <section data-markdown>
+        <script type="text/template">
+## Quarterly Earnings Report
+
+**Email:**25ds2000002@ds.study.iitm.ac.in
+
+- Revenue growth ↑
+- Cost reduction ↓
+
+</script>
+      </section>
+
+      <!-- Slide with fragments -->
+      <section>
+        <h2>Key Metrics</h2>
+        <ul>
+          <li class="fragment">Revenue: $120M</li>
+          <li class="fragment">Profit: $35M</li>
+          <li class="fragment">Expenses: $85M</li>
+        </ul>
+      </section>
+
+      <!-- Slide with code -->
+      <section>
+        <h2>Python Example</h2>
+        <pre><code class="language-python">
+def calculate_roi(profit, investment):
+    return profit / investment
+print(calculate_roi(35000000, 120000000))
+        </code></pre>
+      </section>
+
+      <!-- Slide with math -->
+      <section>
+        <h2>Financial Formula</h2>
+        $$ ROI = \frac{Profit}{Investment} $$
+      </section>
+
+      <!-- Slide with speaker notes -->
+      <section data-notes="Emphasize Q2 performance and growth trends.">
+        <h2>Conclusion</h2>
+        <p>Strong growth in revenue and controlled expenses.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
+    });
+  </script>
+</body>
+</html>
